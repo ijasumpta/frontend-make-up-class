@@ -6,3 +6,21 @@ students = [
     { "id": 5, "name": "Zainab", "age": 17, "subject": "English", "score": 90, "enrolled": True },
 ]
 
+class student():
+    def __init__(self, name, age, score):
+        self.name = name
+        self.age = age
+        self.score = score
+
+
+    def print_score(self):
+        return f"self.name score: {self.score}"
+ 
+
+prices = [1000, 2000, 3000, 5000, 25000, 156000, 240000]
+
+total = 0
+for price in prices:
+    total += price
+        
+print(total)
