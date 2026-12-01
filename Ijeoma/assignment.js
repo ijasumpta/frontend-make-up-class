@@ -133,27 +133,71 @@ console.log(deliveryFee(5, 20000))
 
 
 const calculateBonus = (name, salary, performance) => {
+    const bonus = salary * 0.5
+    let totalSalary = salary + bonus;
+    performance = bonus * 0
+    grade =""
+    
 
+    if(totalSalary >= 50000){
+        grade = "Exellent"
+    }else if (totalSalary >= 20000){
+        grade = "Average"
+    }else {
+        grade = "Good"
+    }
+
+    
+    return{
+        name,
+        salary,
+        bonus,
+        totalSalary,
+        grade,
+    
+    }
+    
 }
 
+console.log(calculateBonus("Godwin", 40000, ));
+console.log(calculateBonus("Ogechi", 15000, ));
+console.log(calculateBonus("Peter", 1500, ));
 
 
 
 
+const calculateDelivery = (customerName, orderAmount, deliveryType) =>{
+    const deliveryFee = orderAmount * 0.1;
+    finalAmount = orderAmount + deliveryFee 
+    deliveryType = ""
 
-const customer = {
-  id: 101,
-  name: "Chidi",
-  address: {
-    city: "Enugu",
-    street: "Ogui Road"
-  }
-};
+    return{
+        customerName,
+        orderAmount,
+        deliveryType,
+    }
+}
 
-console.log(customer);
-
-const updatedCustomer = {...customer, name:"Amaka", ...customer.address }
-updatedCustomer.address.city= "Abuja"
+console.log(calculateDelivery("John", 50000));
 
 
-console.log(updatedCustomer);
+
+// const customer = {
+//   id: 101,
+//   name: "Chidi",
+//   address: {
+//     city: "Enugu",
+//     street: "Ogui Road"
+//   }
+// };
+
+// console.log(customer);
+
+// const updatedCustomer = {...customer, name:"Amaka", ...customer.address }
+// updatedCustomer.address.city= "Abuja"
+
+
+// console.log(updatedCustomer);
+
+// array and object method 
+
