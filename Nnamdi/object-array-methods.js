@@ -28,7 +28,7 @@ console.log()
 console.log()
 //reduce: Calculate the total price
 
-const startIndex = 2;
+const startIndex = 3;
 const totalPrice = prices.reduce((accumulator, currentValue, currentIndex) => {
     if (currentIndex < startIndex) {return accumulator};
     console.log(accumulator)
@@ -56,6 +56,7 @@ const students = [
 //Extract all students score
 //map() uses the callback's return value as the new element in the resulting array.
 //const studentScore = students.map(score => score.score)
+
 const studentScore = students.map(score => score["score"])
 console.log(studentScore)
 
@@ -111,3 +112,7 @@ const products = [
 // - Do not use for or while loops.
 // - Do not mutate the original array or its objects.
 // - Provide an appropriate initial accumulator value for reduce().
+
+const numbers = [2, 4, 5, 11, 14, 15];
+
+const result1

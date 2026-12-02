@@ -1,47 +1,47 @@
 "Strict mode";
 
-// //Traditional function declaration
-// function calculateTotal(price, qty){
-//     return price * qty;
-// }
-// //Explicit arrow function
-// const calaculatePerimeter = (length, width) => {
-//     return 2 * (length  + width)
-// }
+//Traditional function declaration
+function calculateTotal(price, qty){
+    return price * qty;
+}
+//Explicit arrow function
+const calaculatePerimeter = (length, width) => {
+    return 2 * (length  + width)
+}
 
-// //Arrow function with implicit return
-// const greet = (name) => `Hello ${name}`
+//Arrow function with implicit return
+const greet = (name) => `Hello ${name}`
 
-// const myName = "Paparazi";
-// const greet2 = () => `Hello ${myName}`
+const myName = "Paparazi";
+const greet2 = () => `Hello ${myName}`
 
-// //arrow function without parentheses
-// hello = val => "Hello " + val;
+//arrow function without parentheses
+hello = val => "Hello " + val;
 
-// console.log(greet2("Nnamdi"))
-
-
-// //Arrow function and Callbacks
-//  const orders = [
-//     {id: 1, price: 900},
-//     {id: 2, price: 1000},
-//     {id: 3, price: 1200}
-//  ];
-// const prices =orders.map(order => order.price);
-
-// console.log(prices)
+console.log(greet2("Nnamdi"))
 
 
-// const add = (a, b) => a + b;
-// const subract = (a, b) => {return a - b};
-// //const subtract2 = (a, b) => a - b;
-// //const multiply = (a, b) => a * b;
+//Arrow function and Callbacks
+ const orders = [
+    {id: 1, price: 900},
+    {id: 2, price: 1000},
+    {id: 3, price: 1200}
+ ];
+const prices =orders.map(order => order.price);
 
-// const addition = add(10, 5);
+console.log(prices)
 
-// console.log(addition)
-// console.log(subract(10, 5))
-// //console.log(subtract2(10, 5))
+
+const add = (a, b) => a + b;
+const subract = (a, b) => {return a - b};
+//const subtract2 = (a, b) => a - b;
+//const multiply = (a, b) => a * b;
+
+const addition = add(10, 5);
+
+console.log(addition)
+console.log(subract(10, 5))
+//console.log(subtract2(10, 5))
 
 
 const double = (number) => number * 2;
