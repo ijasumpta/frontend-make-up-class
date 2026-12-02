@@ -113,6 +113,19 @@ const products = [
 // - Do not mutate the original array or its objects.
 // - Provide an appropriate initial accumulator value for reduce().
 
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+
 const numbers = [2, 4, 5, 11, 14, 15];
 
-const result1
+const result1 =  numbers.map(number => number * 2)
+console.log(result1);
+
+const result2 = numbers.filter(number => number % 2 === 0);
+console.log(result2);
+
+const result3 = numbers.reduce((acc, number) => acc + number, 0);
+console.log(result3);
