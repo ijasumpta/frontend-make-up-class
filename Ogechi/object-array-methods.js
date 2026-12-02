@@ -35,3 +35,7 @@ function totalAmount(orderAmount) {
 }
  console.log(totalAmount(120000));
 
+// Class exercise
+const number = [2, 4, 5, 11, 14, 15]
+const result1
+

@@ -100,3 +100,4 @@ const products = [
 // - Do not use for or while loops.
 // - Do not mutate the original array or its objects.
 // - Provide an appropriate initial accumulator value for reduce().
+
