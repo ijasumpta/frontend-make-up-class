@@ -6,15 +6,26 @@ const prices = [1000, 2000, 3000, 5000, 25000, 160000, 240000];
 
 
 //map() uses the callback's return value as the new element in the resulting array.
-//Map: apply a 10% discount to every price
+//Map: apply a 10% discount or more to every price
 const discountedPrice = prices.map(price => price * 0.1)
 console.log(prices)
 console.log(discountedPrice)
+
 
 //Filter: select affordable price
 const affordablePrice = prices.filter(price => price <= 5000);
 console.log(affordablePrice)
 
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
 //reduce: Calculate the total price
 
 const startIndex = 3;
