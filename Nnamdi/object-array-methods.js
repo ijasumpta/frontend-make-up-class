@@ -132,12 +132,38 @@ console.log(totalPrice);
 // console.log()
 
 // const numbers = [2, 4, 5, 11, 14, 15];
+const result1 = numbers.map(num => num * 2);
+
+const result2 = numbers.filter(num => num % 2 === 0);
+
+const result3 = numbers.reduce((acc, currentValue) => acc + currentValue, 0);
+
+const result4 = numbers.filter(num => num > 5);
+
+// console.log(result1)
+// console.log(result2)
+// console.log(result3)
+// console.log(result4)
+
+
+const age = [1, 5, 12, 17, 20, 25, 30];
+ // Write a function that return all even age
+ // Write a function that raise each age by the power of 2
+ // Write an explicit arrow function that sum all the age and return the total
+
+const result1 =  numbers.map(number => number * 2)
+console.log(result1);
 
 // const result1 =  numbers.map(number => number * 2)
 // console.log(result1);
 
+<<<<<<< HEAD
 // const result2 = numbers.filter(number => number % 2 === 0);
 // console.log(result2);
 
 // const result3 = numbers.reduce((acc, number) => acc + number, 0);
 // console.log(result3);
+=======
+const result3 = numbers.reduce((acc, number) => acc + number, 0);
+console.log(result3);
+>>>>>>> baaf5e86bbe2a87340563292ebfb16c5429ea9cf
