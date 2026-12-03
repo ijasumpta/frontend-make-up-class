@@ -58,7 +58,7 @@ console.log(calculateFee(5000));
 console.log(createUser("Nnamdi"))
 
 //Arrow function as callbacks
-const prices = [1000, 2000, 3000]
+//const prices = [1000, 2000, 3000]
 
 const applyDiscount = price => price * 0.9;
 
