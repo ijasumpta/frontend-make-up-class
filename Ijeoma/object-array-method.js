@@ -29,7 +29,3 @@ const students = [
 // 2. Return an array containing only the students' names.
 // 3. Calculate the average score of all students.
 
-const studentAvg = students.reduce((acc, currentValue) => {
-    const total = acc + currentValue
-    const avg = total / students.score
-})
