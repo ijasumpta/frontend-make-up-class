@@ -276,3 +276,31 @@ const products = [
 // - Do not use for or while loops.
 // - Do not mutate the original array or its objects.
 // - Provide an appropriate initial accumulator value for reduce().
+
+
+
+const age = [1, 5, 12, 17, 20, 25, 30];
+ // Write a function that return all even age
+ // Write a function that raise each age by the power of 2
+ // Write an explicit arrow function that sum all the age and return the total
+
+
+ const age1 = age.filter( age => age % 2 === 0);
+ 
+ const age2 = age.map(age => age ** 2 );
+
+ const age3 = age.reduce((acc, age ) => acc + age , 0);
+
+ // implicit arrow funtion
+ const age4 = age.reduce((acc, age ) => {
+    return (
+        acc + age
+    ) 
+    
+ }, 0) 
+
+
+console.log(age1);
+console.log(age2);
+console.log(age3);
+console.log(age4);
