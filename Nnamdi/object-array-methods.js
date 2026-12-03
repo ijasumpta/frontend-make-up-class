@@ -126,6 +126,7 @@ console.log(totalPrice);
 // - Provide an appropriate initial accumulator value for reduce().
 
 
+// const result1
 // console.log()
 // console.log()
 // console.log()
@@ -147,8 +148,8 @@ console.log(totalPrice);
 
 
 
-const result1 =  numbers.map(number => number * 2)
-console.log(result1);
+// const result1 =  numbers.map(number => number * 2)
+// console.log(result1);
 
 // const result1 =  numbers.map(number => number * 2)
 // console.log(result1);
