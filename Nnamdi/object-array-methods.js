@@ -6,15 +6,26 @@ const prices = [1000, 2000, 3000, 5000, 25000, 160000, 240000];
 
 
 //map() uses the callback's return value as the new element in the resulting array.
-//Map: apply a 10% discount to every price
+//Map: apply a 10% discount or more to every price
 const discountedPrice = prices.map(price => price * 0.1)
 console.log(prices)
 console.log(discountedPrice)
+
 
 //Filter: select affordable price
 const affordablePrice = prices.filter(price => price <= 5000);
 console.log(affordablePrice)
 
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
 //reduce: Calculate the total price
 
 const startIndex = 3;
@@ -102,6 +113,12 @@ const products = [
 // - Do not mutate the original array or its objects.
 // - Provide an appropriate initial accumulator value for reduce().
 
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+
 const numbers = [2, 4, 5, 11, 14, 15];
 
 const result1 = numbers.map(num => num * 2);
@@ -123,3 +140,11 @@ const age = [1, 5, 12, 17, 20, 25, 30];
  // Write a function that raise each age by the power of 2
  // Write an explicit arrow function that sum all the age and return the total
 
+const result1 =  numbers.map(number => number * 2)
+console.log(result1);
+
+const result2 = numbers.filter(number => number % 2 === 0);
+console.log(result2);
+
+const result3 = numbers.reduce((acc, number) => acc + number, 0);
+console.log(result3);
