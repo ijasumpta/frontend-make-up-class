@@ -145,6 +145,11 @@ console.log()
 // // console.log()
 // // console.log()
 // // console.log()
+// const result1
+// console.log()
+// console.log()
+// console.log()
+// console.log()
 
 // // const numbers = [2, 4, 5, 11, 14, 15];
 // // const result1 = numbers.map(num => num * 2);
@@ -162,6 +167,12 @@ console.log()
 
 
 
+<<<<<<< HEAD
+=======
+// const result1 =  numbers.map(number => number * 2)
+// console.log(result1);
+
+>>>>>>> 8705320562ed4b897cf0db04fd737bae5f0eb50c
 // const result1 =  numbers.map(number => number * 2)
 // console.log(result1);
 
