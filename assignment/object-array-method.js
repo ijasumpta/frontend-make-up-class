@@ -38,4 +38,7 @@ const myProducts = [
 //1. Write a function that add two numbers 
 //2. Write a function that calculate total of a given array of number. const numbers= [10, 13, 16, 18]
 //3. Write a function that takes two numbers and subract it
+//4. Write a function that add three numbers and return the value using the return keyword
+//5. Write a function that multiply two numbers and print the result. Hint: console.log should be inside the function body
+//6. Write a function that divide two numbers
 
