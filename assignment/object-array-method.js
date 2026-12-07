@@ -13,7 +13,12 @@ const products = [
 // 3. Use reduce() to calculate the total price of the available products.
 // 4. Use map() to create a new array of all products with their prices reduced by 10%, without modifying the original product objects.
 
-
+// Solution
+// const product = {
+//     name: "Laptop",
+//     price: 250000,
+//     inStock: true
+// };
 
 const myProducts = [
   { name: "standing fan", price: 50000, availableProduct: true },
