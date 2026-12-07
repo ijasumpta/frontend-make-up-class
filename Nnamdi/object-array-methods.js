@@ -91,6 +91,13 @@ const products = [
 // 4. Use map() to create a new array of all products with their prices reduced by 10%, without modifying the original product objects.
 
 
+const newArray = products.map(products => ({
+    ...products => products ["price"]  * 0.1 , 
+
+} ) )
+
+console.log(newArray);
+
 const  stockedProduct = products.filter(stock => stock ["inStock"] === true);
 console.log(stockedProduct);
 
@@ -100,62 +107,75 @@ console.log(availableProduct);
 const totalPrice = stockedProduct.reduce((acc, price) => acc + price.price , 0) 
 console.log(totalPrice);
 
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
 
 
+// // Expected outputs
+// // Available product names:
+// // ["Laptop", "Keyboard", "Monitor"]
 
-// Expected outputs
-// Available product names:
-// ["Laptop", "Keyboard", "Monitor"]
-
-// Total price:
-// 385000
+// // Total price:
+// // 385000
 
 // Discounted products:
-[
-    { name: "Laptop", price: 225000, inStock: true },
-    { name: "Mouse", price: 4500, inStock: false },
-    { name: "Keyboard", price: 13500, inStock: true },
-    { name: "Monitor", price: 108000, inStock: true },
-    { name: "Headset", price: 18000, inStock: false }
-]
+// [
+//     { name: "Laptop", price: 225000, inStock: true },
+//     { name: "Mouse", price: 4500, inStock: false },
+//     { name: "Keyboard", price: 13500, inStock: true },
+//     { name: "Monitor", price: 108000, inStock: true },
+//     { name: "Headset", price: 18000, inStock: false }
+// ]
 
-// Constraints
-// - Use arrow functions for all callbacks.
-// - Do not use for or while loops.
-// - Do not mutate the original array or its objects.
-// - Provide an appropriate initial accumulator value for reduce().
-
-
-
-const numbers = [2, 4, 5, 11, 14, 15];
-const results1 = numbers.map(num => num * 2);
-
-const results2 = numbers.filter(num => num % 2 === 0);
-
-const results3 = numbers.reduce((acc, currentValue) => acc + currentValue, 0);
-
-const result4 = numbers.filter(num => num > 5);
-
-console.log(result1)
-console.log(result2)
-console.log(result3)
-console.log(result4)
+// // Constraints
+// // - Use arrow functions for all callbacks.
+// // - Do not use for or while loops.
+// // - Do not mutate the original array or its objects.
+// // - Provide an appropriate initial accumulator value for reduce().
 
 
+// const result1
+// console.log()
+// console.log()
+// console.log()
+// console.log()
 
-const resultz1 =  numbers.map(number => number * 2)
-console.log(resultz1);
+// const numbers = [2, 4, 5, 11, 14, 15];
+// const result1 = numbers.map(num => num * 2);
 
-const result1 =  numbers.map(number => number * 2)
-console.log(result1);
+// const result2 = numbers.filter(num => num % 2 === 0);
 
-const result2 = numbers.filter(number => number % 2 === 0);
-console.log(result2);
+// const result3 = numbers.reduce((acc, currentValue) => acc + currentValue, 0);
 
-const resultz3 = numbers.reduce((acc, number) => acc + number, 0);
-console.log(resultz3);
+// const result4 = numbers.filter(num => num > 5);
+
+// console.log(result1)
+// console.log(result2)
+// console.log(result3)
+// console.log(result4)
+
+
+
+// const result1 =  numbers.map(number => number * 2)
+// console.log(result1);
+
+// const result1 =  numbers.map(number => number * 2)
+// console.log(result1);
+
+// const result2 = numbers.filter(number => number % 2 === 0);
+// console.log(result2);
+
+// const result3 = numbers.reduce((acc, number) => acc + number, 0);
+// console.log(result3);
 const result3 = numbers.reduce((acc, number) => acc + number, 0);
-console.log(resultz3);
+console.log(result3);
 
 
 
