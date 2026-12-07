@@ -108,36 +108,49 @@ console.log(order)
 
 // Spreading an object creates a new outer object, 
 // but nested objects and arrays remain shared unless explicitly copied.
-// console.log()
-// console.log()
-// console.log()
-// console.log()
-// console.log()
-// console.log()
-// const turingStudent = {
-//     id: 1,
-//     name: "Ijeoma",
-//     age: 25,
-//     complexion: "fair",
-//     contact: {
-//         phone: 9033972189,
-//         email: "i.j@gmail.com"
-//     },
-// }
+
+
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+
+
+const turingStudent = {
+    id: 1,
+    name: "Ijeoma",
+    age: 25,
+    complexion: "fair",
+    contact: {
+        phone: 9033972189,
+        email: "i.j@gmail.com"
+    },
+}
 
 
 
-// const oldTuringStudent = {
-//   ...turingStudent,
-//   contact: {...turingStudent.contact}
+const oldTuringStudent = {
+  ...turingStudent,
+  contact: {...turingStudent.contact}
  
-//    }
+   }
 
-// oldTuringStudent.name = "Ogechi"
-// oldTuringStudent.contact.email = "Ogechi@gmail.com"
+oldTuringStudent.name = "Ogechi"
+oldTuringStudent.contact.email = "Ogechi@gmail.com"
 
-// console.log(turingStudent)
-// console.log(oldTuringStudent)
+console.log(turingStudent)
+console.log(oldTuringStudent)
+
+
+
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
 
 
 const customer = {
@@ -156,6 +169,14 @@ const updatedCustomer ={
 }
 console.log(customer)
 console.log(updatedCustomer)
+
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
 
 const goodStudents = [
   {id: 1, name: "Wilson", score: 79},

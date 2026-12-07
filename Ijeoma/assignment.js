@@ -251,10 +251,6 @@ const products = [
 
 
 
-
-
-
-
 // Expected outputs
 // Available product names:
 // ["Laptop", "Keyboard", "Monitor"]
@@ -304,3 +300,9 @@ console.log(age1);
 console.log(age2);
 console.log(age3);
 console.log(age4);
+
+
+
+
+
+

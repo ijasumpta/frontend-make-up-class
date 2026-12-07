@@ -91,15 +91,17 @@ const products = [
 // 4. Use map() to create a new array of all products with their prices reduced by 10%, without modifying the original product objects.
 
 
-const newArray = products.map(products => ({
-    ...products => products ["price"]  * 0.1 , 
+// const newArray = products.map(products => {
+//     return{...products ["price"]  * 0.1 , }
 
-} ) )
+// } ) 
 
-console.log(newArray);
+// console.log(newArray);
 
 const  stockedProduct = products.filter(stock => stock ["inStock"] === true);
 console.log(stockedProduct);
+
+
 
 const availableProduct = stockedProduct.map( product => product["name"] )
 console.log(availableProduct);
@@ -107,15 +109,6 @@ console.log(availableProduct);
 const totalPrice = stockedProduct.reduce((acc, price) => acc + price.price , 0) 
 console.log(totalPrice);
 
-console.log()
-console.log()
-console.log()
-console.log()
-console.log()
-console.log()
-console.log()
-console.log()
-console.log()
 
 
 // // Expected outputs
@@ -167,12 +160,9 @@ console.log()
 
 
 
-<<<<<<< HEAD
-=======
 // const result1 =  numbers.map(number => number * 2)
 // console.log(result1);
 
->>>>>>> 8705320562ed4b897cf0db04fd737bae5f0eb50c
 // const result1 =  numbers.map(number => number * 2)
 // console.log(result1);
 
