@@ -33,3 +33,9 @@ const myProducts = [
 // 2. Apply a 10% discount to all available products while retaining their other properties.
 // 3. Calculate the total price of the available products after applying the discount.
 // 4. Return the names of products that are in stock and cost more than ₦100,000 before the discount.
+
+// Assignment 3
+//1. Write a function that add two numbers 
+//2. Write a function that calculate total of a given array of number. const numbers= [10, 13, 16, 18]
+//3. Write a function that takes two numbers and subract it
+
