@@ -20,7 +20,6 @@ const discountedProducts = products.map(product => ({
 
 console.log(discountedProducts)
 
-<<<<<<< HEAD
 
 
 const product = {
@@ -30,5 +29,3 @@ const product = {
 };
 // Create a new object and update the price to 300,000
 
-=======
->>>>>>> a2eaed9781f5a915c00ed09bbb1094813eca6a52
