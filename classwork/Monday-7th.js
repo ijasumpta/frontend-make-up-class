@@ -14,9 +14,12 @@ const products = [
 // 4. Use map() to create a new array of all products with their prices reduced by 10%, without modifying the original product objects.
 
 
+
+
 const product = {
-    name: "Laptop",
+    name: "Corrola",
     price: 250000,
     inStock: true
 };
 // Create a new object and update the price to 300,000
+
