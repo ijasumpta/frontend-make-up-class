@@ -13,7 +13,14 @@ const products = [
 // 3. Use reduce() to calculate the total price of the available products.
 // 4. Use map() to create a new array of all products with their prices reduced by 10%, without modifying the original product objects.
 
+const discountedProducts = products.map(product => ({
+    ...product,
+    price: product.price * 0.9
+}));
 
+console.log(discountedProducts)
+
+<<<<<<< HEAD
 
 
 const product = {
@@ -23,3 +30,5 @@ const product = {
 };
 // Create a new object and update the price to 300,000
 
+=======
+>>>>>>> a2eaed9781f5a915c00ed09bbb1094813eca6a52
