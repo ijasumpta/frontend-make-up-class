@@ -42,3 +42,14 @@ const myProducts = [
 //5. Write a function that multiply two numbers and print the result. Hint: console.log should be inside the function body
 //6. Write a function that divide two numbers
 
+const addNumbers = (numbers) => {
+
+  let total = 0;
+
+  for(let i = 0; i < numbers.length; i++){
+    total = total + numbers[i]
+  }
+  return total
+}
+console.log(addNumbers([10, 13, 16, 18]))
+

@@ -1,77 +1,77 @@
-// const prices = [1000, 2000, 3000, 5000, 25000, 160000, 240000];
+const prices = [1000, 2000, 3000, 5000, 25000, 160000, 240000];
 
-// //const discountedPrice = prices.map(price => price * 0.1)
+//const discountedPrice = prices.map(price => price * 0.1)
 
-// //console.log(discountedPrice)
-
-
-// //map() uses the callback's return value as the new element in the resulting array.
-// //Map: apply a 10% discount or more to every price
-// const discountedPrice = prices.map(price => price * 0.1)
-// console.log(prices)
-// console.log(discountedPrice)
+//console.log(discountedPrice)
 
 
-// //Filter: select affordable price
-// const affordablePrice = prices.filter(price => price <= 5000);
-// console.log(affordablePrice)
-
-// console.log()
-// console.log()
-// console.log()
-// console.log()
-// console.log()
-// console.log()
-// console.log()
-// console.log()
-// console.log()
-// console.log()
-// //reduce: Calculate the total price
-
-// const startIndex = 3;
-// const totalPrice = prices.reduce((accumulator, currentValue, currentIndex) => {
-//     if (currentIndex < startIndex) {return accumulator};
-//     console.log(accumulator)
-//     return accumulator + currentValue;
-// }, 0);
-// console.log(totalPrice)
+//map() uses the callback's return value as the new element in the resulting array.
+//Map: apply a 10% discount or more to every price
+const discountedPrice = prices.map(price => price * 0.1)
+console.log(prices)
+console.log(discountedPrice)
 
 
-// // let total = 0;
-// // for (let index = 0; index < prices.length; index++){
-// //     total += prices[index]
-// // }
+//Filter: select affordable price
+const affordablePrice = prices.filter(price => price <= 5000);
+console.log(affordablePrice)
 
-// //console.log(total)
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+console.log()
+//reduce: Calculate the total price
+
+const startIndex = 3;
+const totalPrice = prices.reduce((accumulator, currentValue, currentIndex) => {
+    if (currentIndex < startIndex) {return accumulator};
+    console.log(accumulator)
+    return accumulator + currentValue;
+}, 0);
+console.log(totalPrice)
 
 
-// const students = [
-//     { "id": 1, "name": "Ada", "age": 16, "subject": "Math", "score": 92, "enrolled": true },
-//     { "id": 2, "name": "Chidi", "age": 17, "subject": "Physics", "score": 88, "enrolled": false },
-//     { "id": 3, "name": "Amaka", "age": 16, "subject": "Biology", "score": 95, "enrolled": true },
-//     { "id": 4, "name": "Tunde", "age": 15, "subject": "Chemistry", "score": 81, "enrolled": false },
-//     { "id": 5, "name": "Zainab", "age": 17, "subject": "English", "score": 90, "enrolled": true },
-// ];
+// let total = 0;
+// for (let index = 0; index < prices.length; index++){
+//     total += prices[index]
+// }
 
-// //Extract all students score
-// //map() uses the callback's return value as the new element in the resulting array.
-// //const studentScore = students.map(score => score.score)
+//console.log(total)
 
-// const studentScore = students.map(score => score["score"])
-// console.log(studentScore)
 
-// //Select student who have enrolled
-// //filter() uses the callback's return value to determine whether to retain the original element.
-// const enrolledStudent = students.filter(enroll => enroll["enrolled"] === true)
-// console.log(enrolledStudent)
+const students = [
+    { "id": 1, "name": "Ada", "age": 16, "subject": "Math", "score": 92, "enrolled": true },
+    { "id": 2, "name": "Chidi", "age": 17, "subject": "Physics", "score": 88, "enrolled": false },
+    { "id": 3, "name": "Amaka", "age": 16, "subject": "Biology", "score": 95, "enrolled": true },
+    { "id": 4, "name": "Tunde", "age": 15, "subject": "Chemistry", "score": 81, "enrolled": false },
+    { "id": 5, "name": "Zainab", "age": 17, "subject": "English", "score": 90, "enrolled": true },
+];
 
-// //Calculate the score of all students
-// //Think of reduce() as a method for building an accumulated result, not merely calculating a sum.
-// //Without an initial value, reduce() uses the first array element as the initial accumulator and begins iteration from the second element.
-// const totalScore = students.reduce((acc, score) => acc + score.score, 0)
-// console.log(totalScore)
+//Extract all students score
+//map() uses the callback's return value as the new element in the resulting array.
+//const studentScore = students.map(score => score.score)
 
-// //filter() decides which elements to keep, while map() decides what each element becomes.
+const studentScore = students.map(score => score["score"])
+console.log(studentScore)
+
+//Select student who have enrolled
+//filter() uses the callback's return value to determine whether to retain the original element.
+const enrolledStudent = students.filter(enroll => enroll["enrolled"] === true)
+console.log(enrolledStudent)
+
+//Calculate the score of all students
+//Think of reduce() as a method for building an accumulated result, not merely calculating a sum.
+//Without an initial value, reduce() uses the first array element as the initial accumulator and begins iteration from the second element.
+const totalScore = students.reduce((acc, score) => acc + score.score, 0)
+console.log(totalScore)
+
+//filter() decides which elements to keep, while map() decides what each element becomes.
 
 
 
