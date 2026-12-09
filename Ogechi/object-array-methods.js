@@ -164,9 +164,17 @@ const addTwoNumbers = (x, y) => {
 };
 console.log(addTwoNumbers(10,13));
 
+// or 
+ const addTwoNumbers1 = (x, y) => x + y;
+ console.log(addTwoNumbers1);
+
 // 2.
  const totalNumber = numbers.reduce((acc, number) => acc + number, 0);
 console.log(totalNumber);
+// or
+
+const totalNumber1 = (l, m, n, o) => l + m + n + o;
+console.log(totalNumber1(10, 13, 16, 18));
 
 // 3. 
 const subtractTwoNumbers = (x, y) => {
