@@ -71,3 +71,30 @@ console.log(totalPrice);
 // })
 // console.log(newProducts);
 
+
+
+
+
+// const discountedProduct =products.map(product => 
+// ({
+//     ...product, 
+//     price: product.price * 0.9
+    
+// })
+// )
+
+// console.log(discountedProduct);
+
+
+// const product = {
+//     name: "Corrola",
+//     price: 250000,
+//     inStock: true
+// };
+// // Create a new object and update the price to 300,000
+
+// const updatedProduct = {
+//     ...product, 
+//     price: 300000,
+// }
+// // console.log(updatedProduct);
