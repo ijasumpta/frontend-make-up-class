@@ -188,6 +188,15 @@ const addNumbers = (a, b, c) => {
 };
 console.log(addNumbers(10,13,16));
 
+// or
+function addNumbers1(numbers) {
+    let total = 0 
+    for(i = 0; i < numbers.length ; i++) {
+        total += numbers[i]
+    }
+    return total
+}
+
 // 5.
 const multiplyNumbers = (num1, num2) => {
     let result = num1 * num2;

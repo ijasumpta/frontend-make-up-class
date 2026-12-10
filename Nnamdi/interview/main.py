@@ -8,13 +8,13 @@ parcels = [
 # dictionary to make retrieving a parcel's status by 
 # its tracking ID more efficient?
 
-# parcel_index = {
-#     "PK001": {"status": "Delivered"},
-#     "PK002": {"status": "pending"},
-#     "PK003": {"status": "In Transit"}
-# }
+parcel_index = {
+    "PK001": {"status": "Delivered"},
+    "PK002": {"status": "pending"},
+    "PK003": {"status": "In Transit"}
+}
 
-#print(parcel_index["PK001"]["status"])
+print(parcel_index["PK001"]["status"])
 
 parcel_index = {
     parcel["id"]: parcel
@@ -47,13 +47,6 @@ original = {
     "skills": ["python","SQL", "FastAPI"]
 }
 
-def add_skill(skill, skills=[]):
-    skills.append(skill)
-    return skills
-
-print(add_skill("python"))
-print(add_skill("FastAPI"))
-print(add_skill("SQL"))
 
 
 # Mutable Default Argument
@@ -215,7 +208,53 @@ print(find_second_largest(numbers))
 
 
 # SQL fundamentals
+#           Users
+#       id	            name
+#       1	            Ada
+#       2	            John
 
+#           Orders
+#       id	user_id	       product
+#       101	    1	       Laptop
+#       102	    1	       Mouse
+#       103	    2	       Keyboard
+
+
+# Retrieve every customer's name alongside the products they ordered.
+SELECT      Users.name, Orders.product
+FROM        Users
+INNER JOIN  Orders
+ON          Users.id = Orders.user_id
+
+
+# Retrieve only orders belonging to Ada.
+SELECT      Users.name, Orders.product
+FROM        Users
+INNER JOIN  Orders
+ON          Users.id = Orders.user_id
+WHERE       Users.name = 'Ada'
+
+
+# SQL query to know how many orders each customer has placed.
+SELECT Users.name, COUNT(*) AS total_orders
+FROM Users
+INNER JOIN Orders
+ON Users.id = Orders.user_id
+GROUP BY Users.id, Users.name;
+# GROUP BY user_id groups orders belonging to the same customer, allowing COUNT(*) to count the orders separately for each customer.
+# Without GROUP BY, COUNT(*) would return just one number: the total number of orders across the entire table.
+
+SELECT user_id, COUNT(*) AS total_orders
+FROM Orders
+GROUP BY user_id
+HAVING COUNT(*) > 2;        # This returns only customers who have placed more than two orders.
+
+UPDATE Users
+SET email = 'john@example.com'
+WHERE id = 2;
+
+DELETE FROM Users
+WHERE id = 2;
 
 
 # Question 2
@@ -342,3 +381,93 @@ number_iterator = iter(numbers)
 print(next(number_iterator))
 print(next(number_iterator))
 print(next(number_iterator))
+
+
+# Data structures and algorithms
+numbers = [1, 1, 2, 2, 3, 3, 3, 3, 4, 4, 4, 5]
+# Write a Python function called count_frequency() that returns a dictionary showing how many times each number appears.
+
+def count_frequency(numbers):
+    freq = {}
+    for num in numbers:
+        if num in freq:
+            freq[num] = freq[num] + 1   # freq[num] retrieves the current count.
+        else:                           # freq[num] + 1 calculates the new count.
+            freq[num] = 1               # freq[num] = 1 initialises a new count.
+    return freq
+print(count_frequency(numbers))
+
+# freq[num] — This references the key num in the dictionary.
+# = 1: Since num doesn't exist yet, Python creates the key num and assigns it the value 1.
+# So the key (the number itself) and the initial value (its count) are added simultaneously in one assignment.
+
+
+
+# Write a function called find_duplicates() 
+# that returns the numbers appearing more than once.
+numbers = [1, 2, 3, 2, 4, 5, 1, 6, 3]
+def find_duplicate(numbers):
+    seen = set()
+    duplicate = set()
+
+    for num in numbers:
+        if num in seen:
+            duplicate.add(num)
+        else:
+            seen.add(num)
+
+    return list(duplicate)
+
+print(find_duplicate(numbers))
+
+# Write a Python function called is_palindrome(word) 
+# that returns True if the word is a palindrome and False otherwise.
+
+def is_palindrome(word):
+    word = word.lower()
+
+    left = 0
+    right = len(word) - 1
+
+    while left < right:
+        if word[left] != word[right]:
+            return False
+        
+        left += 1
+        right -= 1
+
+    return True
+
+print(is_palindrome("Madam"))
+
+numbers = [10, 5, 8, 20, 20, 15]
+# Write a function that returns the second-largest unique number.
+def find_second_largest_number(numbers):
+    largest_number = float("-inf") # -inf represents negative infinity, which is smaller than every ordinary number.
+    second_largest = float("-inf")
+
+    for num in numbers:
+        if num > largest_number:
+            second_largest = largest_number
+            largest_number = num
+        elif num != largest_number and num > second_largest:
+            second_largest = num
+
+    if second_largest == float("-inf"):
+        return None
+
+    return second_largest
+
+print(find_second_largest_number([10, 0]))
+
+# Object-Oriented Programming (OOP)
+class Car:
+    def __init__(self, brand, color):
+        self.brand = brand
+        self.color = color
+
+    def drive(self):
+        print(f"{self.brand} is driving")
+
+car1 = Car("Toyota", "Black")
+car2 = Car("Honda", "White")

@@ -42,3 +42,65 @@ const myProducts = [
 //5. Write a function that multiply two numbers and print the result. Hint: console.log should be inside the function body
 //6. Write a function that divide two numbers
 
+
+
+// Exercise 1: Student Management System
+// Concepts: Array indexing, object properties, adding properties, updating values.
+
+// You are given an array of student objects:
+
+const students = [
+    { id: 1, name: "Ada", age: 22, score: 75 },
+    { id: 2, name: "John", age: 24, score: 82 },
+    { id: 3, name: "Mary", age: 21, score: 68 }
+];
+
+// Your tasks:
+// 1. Access and print John's name.
+// 2. Access and print Mary's score.
+// 3. Update Ada's score from 75 to 90.
+// 4. Add a new property called department to John and set it to "Computer Science".
+// 5. Add a new student to the array:
+{ id: 4, name: "David", age: 23, score: 88 }
+// 6. Increase Mary's age by 1.
+// 7. Print the updated students array.
+
+
+// Exercise 2: E-commerce Product Management
+// Concepts: Nested objects, nested property access, updating nested properties, adding properties.
+
+// You are building a simple product management system.
+
+const product = {
+    id: 101,
+    name: "Laptop",
+    price: 450000,
+    details: {
+        brand: "HP",
+        specifications: {
+            RAM: "8GB",
+            storage: "256GB SSD",
+            processor: "Intel Core i5"
+        }
+    },
+    inventory: {
+        quantity: 15,
+        warehouse: "Lagos"
+    }
+};
+
+// Your tasks:
+// 1. Access and print the product's brand.
+// 2. Access and print its processor.
+// 3. Update the RAM from "8GB" to "16GB".
+// 4. Update the warehouse from "Lagos" to "Abuja".
+// 5. Add a new property called color inside details and set it to "Silver".
+// 6. Add a new property called warranty inside details with the value "2 years".
+// 7. Increase the inventory quantity by 10.
+// 8. Add a new nested object called discount with these properties:
+{
+    percentage: 10,
+    active: true
+}
+
+// 9. Print the updated product object.
