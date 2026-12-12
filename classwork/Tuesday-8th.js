@@ -30,7 +30,7 @@ console.log(typeof(studentName));
 // 3.
 const passedStudents = studentScore.reduce((acc, mark) => acc + mark.score, 0);
 console.log(passedStudents);
-
+1
 const averageScore = passedStudents / studentName.length;
 console.log(averageScore);
 
