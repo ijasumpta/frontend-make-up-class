@@ -51,7 +51,7 @@ const myProducts = [
 
 const students = [
     { id: 1, name: "Ada", age: 22, score: 75 },
-    { id: 2, name: "John", age: 24, score: 82 },
+    //{ id: 2, name: "John", age: 24, score: 82 },
     { id: 3, name: "Mary", age: 21, score: 68 }
 ];
 
@@ -61,10 +61,11 @@ const students = [
 // 3. Update Ada's score from 75 to 90.
 // 4. Add a new property called department to John and set it to "Computer Science".
 // 5. Add a new student to the array:
-{ id: 4, name: "David", age: 23, score: 88 }
+//{ id: 4, name: "David", age: 23, score: 88 }
 // 6. Increase Mary's age by 1.
 // 7. Print the updated students array.
-
+const John_name = students[1].name
+console.log(John_name)
 
 // Exercise 2: E-commerce Product Management
 // Concepts: Nested objects, nested property access, updating nested properties, adding properties.
@@ -89,6 +90,7 @@ const product = {
     }
 };
 
+console.log(product?.name)
 // Your tasks:
 // 1. Access and print the product's brand.
 // 2. Access and print its processor.
@@ -98,9 +100,9 @@ const product = {
 // 6. Add a new property called warranty inside details with the value "2 years".
 // 7. Increase the inventory quantity by 10.
 // 8. Add a new nested object called discount with these properties:
-{
-    percentage: 10,
-    active: true
-}
+// {
+//     percentage: 10,
+//     active: true
+// }
 
 // 9. Print the updated product object.

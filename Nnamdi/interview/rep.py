@@ -35,7 +35,7 @@
 
 numbers = [1, 1, 2, 2, 3, 3, 3, 4, 4, 4, 5, 3, 4, 5, 1, 6, 3, 10, 5, 8, 20, 20, 15]
 # Solution 1
-
+        
 # Solution 2
 
 # Solution 3
@@ -45,5 +45,72 @@ numbers = [1, 1, 2, 2, 3, 3, 3, 4, 4, 4, 5, 3, 4, 5, 1, 6, 3, 10, 5, 8, 20, 20, 
 # Solution 5
 
 
+import json
+import time
+
+PATH = "/home/nnamdi/Documents/GITHUB/frontend-make-up-class/Nnamdi/interview/parcels.json"
 
 
+def load_parcels(path):
+    with open(path, "r", encoding="utf-8") as file:
+        return json.load(file)
+
+
+parcels = load_parcels(PATH)
+
+target_id = parcels[-1]["tracking_code"]
+
+
+def search_list(parcel_list, parcel_id):
+    for parcel in parcel_list:
+        if parcel["tracking_code"] == parcel_id:
+            return parcel
+
+    return None
+
+
+# 2. Build dictionary index
+parcel_index = {
+    parcel["tracking_code"]: parcel
+    for parcel in parcels
+}
+
+
+# 3. Dictionary lookup
+def search_dict(parcel_dict, parcel_id):
+    return parcel_dict.get(parcel_id)
+
+
+# 4. Measure execution time
+def measure_time(function, *args):
+    start = time.perf_counter()
+
+    result = function(*args)
+
+    end = time.perf_counter()
+
+    elapsed = end - start
+
+    return result, elapsed
+
+
+# Run both searches
+list_result, list_time = measure_time(search_list, parcels, target_id)
+
+dict_result, dict_time = measure_time(search_dict, parcel_index, target_id)
+
+
+# Display results
+print(f"Total parcels: {len(parcels)}")
+print(f"Target parcel: {target_id}")
+
+print("\nLIST SEARCH")
+print(f"Found: {list_result is not None}")
+print(f"Time: {list_time * 1000:.6f} ms")
+
+print("\nDICTIONARY LOOKUP")
+print(f"Found: {dict_result is not None}")
+print(f"Time: {dict_time * 1000:.6f} ms")
+
+if dict_time > 0:
+    print(f"\nDictionary lookup was approximately {list_time / dict_time:.2f}x faster.")
