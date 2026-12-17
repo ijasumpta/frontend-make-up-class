@@ -105,8 +105,11 @@ console.log(students);
 students.push({id:4 , name:"David", age:23, score: 88})
 console.log(students);
 
-students[2] .age +=1
+students[2].age += 1
 console.log(students);
+
+console.log("This is the code output am looking for")
+console.log(students[2])
 
 console.log()
 console.log()

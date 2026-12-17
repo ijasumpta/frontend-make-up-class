@@ -51,7 +51,7 @@ const myProducts = [
 
 const students = [
     { id: 1, name: "Ada", age: 22, score: 75 },
-    //{ id: 2, name: "John", age: 24, score: 82 },
+    { id: 2, name: "John", age: 24, score: 82 },
     { id: 3, name: "Mary", age: 21, score: 68 }
 ];
 
