@@ -92,20 +92,20 @@ const students = [
 // 7. Print the updated students array.
 
 //students[1] .name[1];
-console.log(students [1] .name);
+console.log(students [1].name);
 
-console.log(students[2] .score)
+console.log(students[2].score)
 
-students[0] .score = 90;
+students[0].score = 90;
 console.log(students);
 
-students[1] .department = "Computer Science";
+students[1].department = "Computer Science";
 console.log(students);
 
 students.push({id:4 , name:"David", age:23, score: 88})
 console.log(students);
 
-students[2] .age +=1
+students[2].age +=1
 console.log(students);
 
 console.log()
@@ -114,7 +114,7 @@ console.log()
 console.log()
 console.log()
 console.log()
-console.log()
+console.log("this is the updated array");
 
 console.log(students);
 
