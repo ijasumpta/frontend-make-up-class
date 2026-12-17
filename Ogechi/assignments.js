@@ -21,23 +21,30 @@ const students = [
 
 // Solution
 // 1. 
-const studentName = students[1].name;
-console.log(studentName);
+// const studentName = students[1].name;
+// console.log(studentName);
+
+// 1
+students[1].name;
 
 // 2.
-const studentScore = students[2].score
-console.log(studentScore);
+// const studentScore = students[2].score
+// console.log(studentScore);
+
+students[2].score
 
 // 3.
-const updatedScore = students[0].score = 90;
-console.log(updatedScore);
+// const updatedScore = students[0].score = 90;
+// console.log(updatedScore);
+
+students[0].score = 90;
 
 // 4.
-const updatedDepartment = {
-     ...students[1],
-     department:"Computer Science",
-}
-console.log(updatedDepartment);
+// const updatedDepartment = {
+//      ...students[1],
+//      department:"Computer Science"
+// }
+// console.log(updatedDepartment);
 
 // or
 
@@ -46,15 +53,22 @@ students[1].department = "Computer Science"
 console.log(students[1]);
 
 // 5.
-const newStudent = [
-    ...students,
-    {id:4, name: "David", age: 23, score: 88},
-]
-console.log(newStudent);
+// const newStudent = [
+//     ...students,
+//     {id:4, name: "David", age: 23, score: 88},
+// ]
+// console.log(newStudent);
+
+students.push({id:4, name: "David", age: 23, score: 88});
+
 
 // 6.
 students[2].age = students[2].age + 1
 console.log(students[2]);
+
+// or
+
+students[2].age + 1
 
 
 // 7.
@@ -104,44 +118,61 @@ const product = {
 
 // Solution
 
-// 1.
-const productBrand = product.details.brand
-console.log(productBrand); 
 
-// 2.
-const productProcessor = product.details.specifications.processor
-console.log(productProcessor);
+// 1. Access and print the product's brand.
 
-// 3.
-product.details.specifications.RAM = "16GB"
-console.log(product);
+// const productBrand = product.details.brand
+// console.log(productBrand); 
+// console.log(product.details.brand)
 
-// 4.
+
+// // 2. Access and print its processor.
+// const productProcessor = product.details.specifications.processor
+// console.log(productProcessor);
+
+// // 3. Update the RAM from "8GB" to "16GB".
+// product.details.specifications.RAM = "16GB"
+// console.log(product);
+
+// 4. Update the warehouse from "Lagos" to "Abuja".
 const newWarehouse = product.inventory.warehouse = "Abuja"
 console.log(product);
 
-// 5.
+// 5. Add a new property called color inside details and set it to "Silver".
 const productColour = product.details.color = "Silver"
 console.log(productColour);
 
-// 6.
+// 6. Add a new property called warranty inside details with the value "2 years".
 const productWarranty = product.details.warranty = "2 years"
 console.log(productWarranty);
 
-// 7.
+// 7. Increase the inventory quantity by 10.
 const productInventory = product.inventory.quantity = product.inventory.quantity + 10
 console.log(productInventory);
 
-// 8.
-const newObject = {
-    ...product,
-        discount : {
-        percentage : 10,
-        active : true
-    }
-};
-console.log(newObject);
+// 8. Add a new nested object called discount with these properties:
+// {
+//     percentage: 10,
+//     active: true
+// }
 
-// 7.
-let updatedProduct = newObject
-console.log(updatedProduct);
+// const newObject = {
+//     ...product,
+//         discount : {
+//         percentage : 10,
+//         active : true
+//     }
+// };
+// // console.log(newObject);
+// or
+product.discount =
+   {
+       percentage : 10,
+       active : true
+    }
+
+
+// 9. Print the updated product object.
+
+
+console.log(product);
