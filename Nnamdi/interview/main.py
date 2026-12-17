@@ -397,7 +397,7 @@ def count_frequency(numbers):
     return freq
 print(count_frequency(numbers))
 
-# freq[num] — This references the key num in the dictionary.
+# freq[num]: This references the key num in the dictionary.
 # = 1: Since num doesn't exist yet, Python creates the key num and assigns it the value 1.
 # So the key (the number itself) and the initial value (its count) are added simultaneously in one assignment.
 

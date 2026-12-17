@@ -108,6 +108,9 @@ console.log(students);
 students[2].age +=1
 console.log(students);
 
+console.log("This is the code output am looking for")
+console.log(students[2])
+
 console.log()
 console.log()
 console.log()
